@@ -20,11 +20,11 @@
 <!-- osc-apis:start -->
 Six free, keyless APIs on Indian government data. All six are listed in [public-apis](https://github.com/public-apis/public-apis).
 
-<a href="https://github.com/shrinivas-sn/mandi-api"><img src="./assets/mandi-card.svg" width="49%" alt="Mandi Price API" /></a>
 <a href="https://github.com/shrinivas-sn/calendar-api"><img src="./assets/calendar.svg" width="49%" alt="Calendar API" /></a>
 <a href="https://github.com/shrinivas-sn/ev-charging-stations-api"><img src="./assets/ev-charging.svg" width="49%" alt="EV Charging API" /></a>
 <a href="https://github.com/shrinivas-sn/gst-hsn-sac-api"><img src="./assets/gst.svg" width="49%" alt="GST HSN and SAC API" /></a>
 <a href="https://github.com/shrinivas-sn/india-lgd-index-api"><img src="./assets/lgd.svg" width="49%" alt="India LGD Index API" /></a>
+<a href="https://github.com/shrinivas-sn/mandi-api"><img src="./assets/mandi-card.svg" width="49%" alt="Mandi Price API" /></a>
 <a href="https://github.com/shrinivas-sn/msp-benchmarks-api"><img src="./assets/msp.svg" width="49%" alt="MSP Benchmarks API" /></a>
 <!-- osc-apis:end -->
 
@@ -37,7 +37,7 @@ Six free, keyless APIs on Indian government data. All six are listed in [public-
 ## Open source
 
 <!-- osc-contrib:start -->
-**309** pull requests merged across **18** open source repositories, in other people's repos, counted from my contribution trackers.
+**312** pull requests merged across **18** open source repositories, in other people's repos, counted from my contribution trackers.
 
 | Repository | Merged PRs |
 |---|---:|
@@ -45,7 +45,7 @@ Six free, keyless APIs on Indian government data. All six are listed in [public-
 | [Harsh-vardhan09/AthLead](https://github.com/Harsh-vardhan09/AthLead) | 20 |
 | [GauravKarakoti/Secureflow](https://github.com/GauravKarakoti/Secureflow) | 17 |
 | [KanishJebaMathewM/Truxify](https://github.com/KanishJebaMathewM/Truxify) | 17 |
-| [brekkylab/backlot](https://github.com/brekkylab/backlot) | 11 |
+| [brekkylab/backlot](https://github.com/brekkylab/backlot) | 14 |
 | [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | 7 |
 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | 6 |
 | [AditthyaSS/iloveAgents](https://github.com/AditthyaSS/iloveAgents) | 3 |

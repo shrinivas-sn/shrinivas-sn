@@ -38,7 +38,7 @@ Seven free, keyless APIs on Indian government data. All seven are listed in [pub
 ## Open source
 
 <!-- osc-contrib:start -->
-**313** pull requests merged across **18** open source repositories, in other people's repos, counted from my contribution trackers.
+**314** pull requests merged across **19** open source repositories, in other people's repos, counted from my contribution trackers.
 
 | Repository | Merged PRs |
 |---|---:|
@@ -51,7 +51,7 @@ Seven free, keyless APIs on Indian government data. All seven are listed in [pub
 | [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | 7 |
 | [AditthyaSS/iloveAgents](https://github.com/AditthyaSS/iloveAgents) | 3 |
 
-<sub>and 10 more repositories</sub>
+<sub>and 11 more repositories</sub>
 <!-- osc-contrib:end -->
 
 ## Things I built for myself

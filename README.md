@@ -38,7 +38,7 @@ Seven free, keyless APIs on Indian government data. All seven are listed in [pub
 ## Open source
 
 <!-- osc-contrib:start -->
-**314** pull requests merged across **19** open source repositories, in other people's repos, counted from my contribution trackers.
+**315** pull requests merged across **19** open source repositories, in other people's repos, counted from my contribution trackers.
 
 | Repository | Merged PRs |
 |---|---:|

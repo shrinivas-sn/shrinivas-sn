@@ -2,8 +2,14 @@
 
 ## Activity
 
+<p align="center">
 <a href="https://github.com/shrinivas-sn"><img src="./assets/stats.svg" width="49%" alt="GitHub stats" /></a>
 <a href="https://github.com/shrinivas-sn"><img src="https://streak-stats.demolab.com/?user=shrinivas-sn&hide_border=true&border_radius=12&background=13151C&ring=C9A76A&fire=C9A76A&currStreakNum=EDEFF3&currStreakLabel=C9A76A&sideNums=EDEFF3&sideLabels=8D93A3&dates=8D93A3&stroke=272B38" width="49%" alt="GitHub streak" /></a>
+</p>
+
+<p align="center">
+<a href="https://gitbuddy-project.vercel.app/leaderboard"><img src="https://gitbuddy-project.vercel.app/api/card?user=shrinivas-sn" width="49%" alt="GitBuddy rank" /></a>
+</p>
 
 ## Stack
 
@@ -20,21 +26,23 @@
 <!-- osc-apis:start -->
 Seven free, keyless APIs on Indian government data. All seven are listed in [public-apis](https://github.com/public-apis/public-apis).
 
-<a href="https://github.com/shrinivas-sn/calendar-api"><img src="./assets/calendar.svg" width="100%" alt="Calendar API" /></a>
+<p align="center">
+<a href="https://github.com/shrinivas-sn/calendar-api"><img src="./assets/calendar.svg" width="49%" alt="Calendar API" /></a>
 <a href="https://github.com/shrinivas-sn/ev-charging-stations-api"><img src="./assets/ev-charging.svg" width="49%" alt="EV Charging API" /></a>
 <a href="https://github.com/shrinivas-sn/gst-hsn-sac-api"><img src="./assets/gst.svg" width="49%" alt="GST HSN and SAC API" /></a>
 <a href="https://github.com/shrinivas-sn/india-gi-tags-api"><img src="./assets/india-gi-tags.svg" width="49%" alt="India GI Tags API" /></a>
 <a href="https://github.com/shrinivas-sn/india-lgd-index-api"><img src="./assets/lgd.svg" width="49%" alt="India LGD Index API" /></a>
 <a href="https://github.com/shrinivas-sn/mandi-api"><img src="./assets/mandi-card.svg" width="49%" alt="Mandi Price API" /></a>
 <a href="https://github.com/shrinivas-sn/msp-benchmarks-api"><img src="./assets/msp.svg" width="49%" alt="MSP Benchmarks API" /></a>
+</p>
 <!-- osc-apis:end -->
 
-### 28 more, 35 live in total
+### 31 more, 38 live in total
 
 | Topic | APIs |
 |---|---|
 | Government and law | [Census 2011](https://india-census-2011-api.vercel.app) · [Crime statistics](https://india-crime-statistics-api.vercel.app) · [Criminal law crosswalk](https://india-criminal-law-crosswalk-api.vercel.app) · [Limitation periods](https://india-limitation-periods-api.vercel.app) · [Traffic penalties](https://india-traffic-penalties-api.vercel.app) · [NIC-2025 industry codes](https://india-nic-2025-api.vercel.app) · [NSQF qualifications](https://india-nsqf-api.vercel.app) · [Supreme Court judgments](https://india-supreme-court-judgments-api.vercel.app) |
-| Money and business | [Company master (MCA)](https://india-company-master-api.vercel.app) · [IFSC status](https://india-ifsc-status-api.vercel.app) · [TDS and TCS rates](https://india-tds-rates-api.vercel.app) · [RBI lender check](https://rbi-lender-check-api.vercel.app) |
+| Money and business | [Company master (MCA)](https://india-company-master-api.vercel.app) · [IFSC status](https://india-ifsc-status-api.vercel.app) · [TDS and TCS rates](https://india-tds-rates-api.vercel.app) · [RBI lender check](https://rbi-lender-check-api.vercel.app) · [RBI policy rates](https://india-rbi-policy-rates-api.vercel.app) · [RBI payment operators](https://india-rbi-payment-operators-api.vercel.app) · [Small savings rates](https://india-small-savings-rates-api.vercel.app) |
 | Health and food | [Medicine schedules](https://india-medicine-schedules-api.vercel.app) · [Essential medicines (NLEM 2022)](https://india-nlem-2022-api.vercel.app) · [Drug ceiling prices (NPPA)](https://india-nppa-api.vercel.app) · [FSSAI food additives](https://india-fssai-additives-api.vercel.app) |
 | Transport and post | [Railway stations](https://india-railway-stations-api.vercel.app) · [RTO directory](https://rto-directory-api.vercel.app) · [Road accidents](https://india-road-accidents-api.vercel.app) · [Major ports cargo](https://india-major-ports-cargo-api.vercel.app) · [Post rates](https://india-post-rates-api.vercel.app) · [Address parser](https://indian-address-parser-api.vercel.app) |
 | Environment and weather | [Air quality](https://india-air-quality-api.vercel.app) · [Disaster alerts](https://india-disaster-alerts-api.vercel.app) · [Protected areas](https://india-protected-areas-api.vercel.app) |
@@ -42,9 +50,11 @@ Seven free, keyless APIs on Indian government data. All seven are listed in [pub
 
 ## Developer tools
 
+<p align="center">
 <a href="https://github.com/shrinivas-sn/shri-harness"><img src="./assets/shri.svg" width="32%" alt="shri" /></a>
 <a href="https://github.com/shrinivas-sn/verify-claims"><img src="./assets/verify-claims.svg" width="32%" alt="verify-claims" /></a>
 <a href="https://github.com/shrinivas-sn/adapter-ingestion"><img src="./assets/adapter-ingestion.svg" width="32%" alt="adapter-ingestion" /></a>
+</p>
 
 ## Open source
 

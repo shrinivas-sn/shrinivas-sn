@@ -43,12 +43,12 @@ Seven free, keyless APIs on Indian government data. All seven are listed in [pub
 </p>
 <!-- osc-apis:end -->
 
-### 31 more, 38 live in total
+### 34 more, 41 live in total
 
 | Topic | APIs |
 |---|---|
 | Government and law | [Census 2011](https://india-census-2011-api.vercel.app) · [Crime statistics](https://india-crime-statistics-api.vercel.app) · [Criminal law crosswalk](https://india-criminal-law-crosswalk-api.vercel.app) · [Limitation periods](https://india-limitation-periods-api.vercel.app) · [Traffic penalties](https://india-traffic-penalties-api.vercel.app) · [NIC-2025 industry codes](https://india-nic-2025-api.vercel.app) · [NSQF qualifications](https://india-nsqf-api.vercel.app) · [Supreme Court judgments](https://india-supreme-court-judgments-api.vercel.app) |
-| Money and business | [Company master (MCA)](https://india-company-master-api.vercel.app) · [IFSC status](https://india-ifsc-status-api.vercel.app) · [TDS and TCS rates](https://india-tds-rates-api.vercel.app) · [RBI lender check](https://rbi-lender-check-api.vercel.app) · [RBI policy rates](https://india-rbi-policy-rates-api.vercel.app) · [RBI payment operators](https://india-rbi-payment-operators-api.vercel.app) · [Small savings rates](https://india-small-savings-rates-api.vercel.app) |
+| Money and business | [Company master (MCA)](https://india-company-master-api.vercel.app) · [IFSC status](https://india-ifsc-status-api.vercel.app) · [TDS and TCS rates](https://india-tds-rates-api.vercel.app) · [RBI lender check](https://rbi-lender-check-api.vercel.app) · [RBI policy rates](https://india-rbi-policy-rates-api.vercel.app) · [RBI payment operators](https://india-rbi-payment-operators-api.vercel.app) · [Small savings rates](https://india-small-savings-rates-api.vercel.app) · [Trade mark fees](https://india-trademark-fees-api.vercel.app) · [Patent fees](https://india-patent-fees-api.vercel.app) · [Copyright and design fees](https://india-copyright-design-fees-api.vercel.app) |
 | Health and food | [Medicine schedules](https://india-medicine-schedules-api.vercel.app) · [Essential medicines (NLEM 2022)](https://india-nlem-2022-api.vercel.app) · [Drug ceiling prices (NPPA)](https://india-nppa-api.vercel.app) · [FSSAI food additives](https://india-fssai-additives-api.vercel.app) |
 | Transport and post | [Railway stations](https://india-railway-stations-api.vercel.app) · [RTO directory](https://rto-directory-api.vercel.app) · [Road accidents](https://india-road-accidents-api.vercel.app) · [Major ports cargo](https://india-major-ports-cargo-api.vercel.app) · [Post rates](https://india-post-rates-api.vercel.app) · [Address parser](https://indian-address-parser-api.vercel.app) |
 | Environment and weather | [Air quality](https://india-air-quality-api.vercel.app) · [Disaster alerts](https://india-disaster-alerts-api.vercel.app) · [Protected areas](https://india-protected-areas-api.vercel.app) |
